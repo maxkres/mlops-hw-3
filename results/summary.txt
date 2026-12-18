@@ -1,0 +1,36 @@
+baseline success 68 queries 78 calls 156 usd 0.010881215999999999 per success 0.00016001788235294116 judge 0.020845392
+tokens 77227
+hit 18 18
+tools 14 16
+sources 16 18
+facts 70
+grounded 72
+behavior 71
+mem 12 12
+ttft [2.03055 4.38212]
+total [2.2641  4.74179]
+differences []
+candidate success 70 queries 78 calls 156 usd 0.01186887 per success 0.00016955528571428573 judge 0.019367676
+tokens 80900
+hit 18 18
+tools 16 16
+sources 17 18
+facts 70
+grounded 72
+behavior 72
+mem 12 12
+ttft [1.9017   4.037635]
+total [2.14645 4.26921]
+differences []
+load-candidate-1.json 30 30 0.452 req/s
+first [1.654 3.298]
+seconds [2.032 3.547]
+USD 0.0045657599999999994
+load-candidate-4.json 30 30 1.564 req/s
+first [1.843 3.1  ]
+seconds [2.131 3.486]
+USD 0.00449388
+load-candidate-8.json 30 30 1.939 req/s
+first [3.208 5.303]
+seconds [3.573 5.572]
+USD 0.00447108

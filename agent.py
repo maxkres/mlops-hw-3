@@ -7,6 +7,8 @@ from pydantic import BaseModel, ConfigDict, Field
 from typing import Literal
 from contextlib import aclosing
 
+os.environ["NO_PROXY"] = "localhost,127.0.0.1,service," + os.getenv("NO_PROXY", "")
+os.environ["no_proxy"] = os.environ["NO_PROXY"]
 app = FastAPI()
 cfg = json.loads(Path("config.json").read_text())
 version = os.getenv("CONFIG", "baseline")

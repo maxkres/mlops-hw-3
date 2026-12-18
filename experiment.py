@@ -125,6 +125,7 @@ def cases(name):
 def evaluate():
     out = Path("results") / version
     out.mkdir(exist_ok=True, parents=True)
+    (out / "judge.jsonl").unlink(missing_ok=True)
     (out / "versions.json").write_text(dump(fingerprint()))
     with ThreadPoolExecutor(5) as pool, open(out / "runs.jsonl", "w") as f:
         for row in pool.map(

@@ -1,0 +1,2 @@
+[{'id': 'demo-ebc49df401284d1eb0713aa7fbc0b23c', 'v': 1, 'chunk': 0, 'body': 'Размер загружаемого файла — Учебная квота 1', 'kind': 'manual', 'scope': 'public', 'score': 0.8643099614095893}]
+[{'id': 'demo-ebc49df401284d1eb0713aa7fbc0b23c', 'v': 2, 'chunk': 0, 'body': 'Размер загружаемого файла — Учебная квота 2', 'kind': 'manual', 'scope': 'public', 'score': 0.8622213953697228}]
